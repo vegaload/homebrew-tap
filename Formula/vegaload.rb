@@ -5,21 +5,21 @@
 class Vegaload < Formula
   desc "Open-source load testing for code and AI agents. One static binary."
   homepage "https://github.com/vegaload/vegaload"
-  version "0.10.1"
+  version "0.10.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vegaload/vegaload/releases/download/v0.10.1/vegaload_0.10.1_darwin_amd64.tar.gz"
-      sha256 "8babf477b1762769aaac1d77a83a2024893d8f47b587bb720a1c971bb4e30905"
+      url "https://github.com/vegaload/vegaload/releases/download/v0.10.2/vegaload_0.10.2_darwin_amd64.tar.gz"
+      sha256 "8a6fc7d50422342a6ba52857e40e5e42d550733a923277d1351f6c7f7bc85602"
 
       define_method(:install) do
         bin.install "vegaload"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vegaload/vegaload/releases/download/v0.10.1/vegaload_0.10.1_darwin_arm64.tar.gz"
-      sha256 "186336498b8ef8b4e77604ccd18fe87090375b4f924f69b92e7f24aefce8b0e4"
+      url "https://github.com/vegaload/vegaload/releases/download/v0.10.2/vegaload_0.10.2_darwin_arm64.tar.gz"
+      sha256 "7dfea40f8b2070cd0f864f4e9855d9c307b0977594d06f01bd2820c9e8e74fd0"
 
       define_method(:install) do
         bin.install "vegaload"
@@ -29,15 +29,15 @@ class Vegaload < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vegaload/vegaload/releases/download/v0.10.1/vegaload_0.10.1_linux_amd64.tar.gz"
-      sha256 "b23d4f161ae4e059dd81d3ddf1c1d3374e31249d7cfabe826b28aa1c80b36dc0"
+      url "https://github.com/vegaload/vegaload/releases/download/v0.10.2/vegaload_0.10.2_linux_amd64.tar.gz"
+      sha256 "3ca000983ec7208682d22d9250636caad6d19bf845c36dcaf2a37b49c1c8c934"
       define_method(:install) do
         bin.install "vegaload"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vegaload/vegaload/releases/download/v0.10.1/vegaload_0.10.1_linux_arm64.tar.gz"
-      sha256 "c6fde3596098d097880ce3ae4fada7cbac33f18cdf2987b100df2c87bb4a2d76"
+      url "https://github.com/vegaload/vegaload/releases/download/v0.10.2/vegaload_0.10.2_linux_arm64.tar.gz"
+      sha256 "720da8a55a563804b1c5542a09c5bb11bc7736b6c8ca188681fdb8367346fdb8"
       define_method(:install) do
         bin.install "vegaload"
       end
